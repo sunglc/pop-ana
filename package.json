@@ -1,0 +1,19 @@
+{
+  "name": "popcornai-analytics-dashboard",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.mjs",
+    "dev": "node src/server.mjs",
+    "typecheck": "node --check src/server.mjs",
+    "lint": "node --check src/server.mjs",
+    "build": "npm run lint"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "pg": "^8.16.3"
+  }
+}
